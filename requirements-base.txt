@@ -11,7 +11,7 @@ django-jsonfield>=0.9.13,<0.9.14
 django-picklefield>=0.3.0,<0.4.0
 django-sudo>=2.1.0,<3.0.0
 django-templatetag-sugar>=0.1.0
-Django>=1.6.11,<1.7
+Django>=3.2.14
 djangorestframework>=2.4.8,<2.5.0
 email-reply-parser>=0.2.0,<0.3.0
 enum34>=1.1.6,<1.2.0
@@ -34,7 +34,7 @@ oauth2>=1.5.167
 parsimonious==0.8.0
 percy>=1.1.2
 petname>=2.0,<2.1
-Pillow>=3.2.0,<=4.2.1
+Pillow>=9.0.0
 progressbar2>=3.10,<3.11
 psycopg2>=2.6.0,<2.8.0
 PyJWT>=1.5.0,<1.6.0
@@ -45,14 +45,14 @@ python-dateutil>=2.0.0,<3.0.0
 python-memcached>=1.53,<2.0.0
 python-openid>=2.2
 python-u2flib-server>=4.0.1,<4.1.0
-PyYAML>=3.11,<3.12
+PyYAML>=5.4
 qrcode>=5.2.2,<6.0.0
 querystring_parser>=1.2.3,<2.0.0
 raven>=6.0.0,<=6.4.0
 rb>=1.7.0,<2.0.0
 redis-py-cluster==1.3.4
 redis>=2.10.3,<2.10.6
-requests[security]>=2.18.4,<2.19.0
+requests>=2.20
 selenium==3.11.0
 semaphore>=0.2.0,<0.3.0
 setproctitle>=1.1.7,<1.2.0
@@ -67,5 +67,5 @@ toronado>=0.0.11,<0.1.0
 ua-parser>=0.6.1,<0.8.0
 # for bitbucket client
 unidiff>=0.5.4
-urllib3>=1.22,<1.23
+urllib3>=1.24.3
 uwsgi>2.0.0,<2.1.0
